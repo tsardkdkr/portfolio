@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Educational Trip Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#top" id="brandName">Your Name</a>
+    <nav aria-label="Sections">
+      <a class="on" href="#top">Home</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#photos">Photos</a>
+      <a href="#journal">Journal</a>
+    </nav>
+    <p class="where"><span id="stampPlace"></span><br><span id="stampDates"></span></p>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="name-wrap">
+        <h1 class="big"><span class="first" id="heroFirst"></span><span class="last" id="heroLast"></span></h1>
+        <div class="portrait"><img id="portrait" src="images/profile.png" alt="Portrait"></div>
+      </div>
+      <div class="hero-bottom">
+        <div class="hero-copy">
+          <p class="course" id="course"></p>
+          <h2 id="tripTitle"></h2>
+          <p class="intro" id="intro"></p>
+          <a class="btn" href="#journal">Read my journal</a>
+        </div>
+        <div class="cards">
+          <a class="card" href="#certificates">Proof of the trip, certificate by certificate</a>
+          <a class="card" href="#photos">Moments from the road, caught on camera</a>
+          <a class="card" href="#journal">What I saw, did, and learned each day</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="certificates">
+      <h2>Certificates</h2>
+      <p class="lead">Proof of participation in the educational trip.</p>
+      <div class="cert-grid" id="certGrid"></div>
+    </section>
+    <section class="block alt" id="photos">
+      <h2>Photos</h2>
+      <p class="lead">Click a photo to enlarge it.</p>
+      <div class="gallery" id="gallery"></div>
+    </section>
+    <section class="block" id="journal">
+      <h2>Journal</h2>
+      <p class="lead">What I saw, did, and learned along the way.</p>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+  </main>
+
+  <footer class="foot"><p id="footerText"></p></footer>
+
+  <dialog id="viewer" aria-label="Enlarged image">
+    <button type="button" class="close" id="closeViewer">Close</button>
+    <img id="viewerImg" alt="">
+    <p id="viewerCaption"></p>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
